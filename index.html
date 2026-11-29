@@ -1,0 +1,2404 @@
+<!DOCTYPE html>
+<html lang="si" class="dark"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNzAxMzg2MDMyNDM1ODIyMTEwMiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzAyMGFhODFkNDYwMDAyM2RfaW5kZXguaHRtbC04MDAifSwiZXhwIjoxNzk1OTU2MzY2LCJpYXQiOjE3OTU5NTI3NjYsImFsZyI6IlJTMjU2In0.gissCo1S6r4IPgu2BTXRfajWs5sxbrlDi7oGy7Z-O9fXgMSaYHPhhJ3mGFBhHfWzx6TCkLKr0AaX_KM5S6IWHrWYxeNihl1u5fGGrNeFhhB-pGhEFxj9kVCkTPu_YrhuSkMcGnDYLcKb_E157r_C8eo68bd2DyC1ij_sgcPQqzYmR0K_Wsjs5ui7DXPxyDPddFe-O6MfKy3NaFoHD_NNn6YvCWjJWHvieTTwd7-ntr7nW8ejFxh5pvIrOzxOwojauE_BPid_3PZLjyvv-tiTaarofn68c58HlwIt8khlBNbx3EABN49LYPZayWXsdumVUDBqvS16gWO3L7dzbyTuUg","c_020aa81d4600023d_index.html-800")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>AppForge Admin — Live Web App Publisher</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Noto+Sans+Sinhala:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Sinhala"', 'Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * { -webkit-tap-highlight-color: transparent; }
+    body {
+      background-color: #0B1120;
+      color: #f8fafc;
+      font-family: 'Noto Sans Sinhala', 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .glass-bar {
+      background: rgba(11, 17, 32, 0.9);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .glass-card {
+      background: linear-gradient(155deg, rgba(30, 41, 59, 0.88), rgba(15, 23, 42, 0.96));
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      box-shadow: 0 14px 36px -14px rgba(0, 0, 0, 0.72);
+    }
+    .page-fade {
+      animation: pageIn 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes pageIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: #0B1120; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 999px; }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:"Noto Sans Sinhala", Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:"JetBrains Mono", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.-bottom-24{bottom:-6rem}.-left-24{left:-6rem}.-right-24{right:-6rem}.-top-24{top:-6rem}.left-1\/2{left:50%}.right-0{right:0px}.top-0{top:0px}.top-4{top:1rem}.-right-10{right:-2.5rem}.-top-10{top:-2.5rem}.bottom-0{bottom:0px}.z-10{z-index:10}.z-\[90\]{z-index:90}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.col-span-3{grid-column:span 3 / span 3}.col-span-9{grid-column:span 9 / span 9}.mx-auto{margin-left:auto;margin-right:auto}.mb-1\.5{margin-bottom:0.375rem}.mb-1{margin-bottom:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-16{height:4rem}.h-72{height:18rem}.h-8{height:2rem}.h-10{height:2.5rem}.h-2{height:0.5rem}.h-36{height:9rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-9{height:2.25rem}.h-2\.5{height:0.625rem}.h-full{height:100%}.h-11{height:2.75rem}.min-h-\[48px\]{min-height:48px}.min-h-screen{min-height:100vh}.min-h-\[38px\]{min-height:38px}.min-h-\[42px\]{min-height:42px}.min-h-\[44px\]{min-height:44px}.min-h-\[46px\]{min-height:46px}.min-h-\[50px\]{min-height:50px}.min-h-\[52px\]{min-height:52px}.min-h-\[40px\]{min-height:40px}.w-12{width:3rem}.w-16{width:4rem}.w-72{width:18rem}.w-8{width:2rem}.w-\[92\%\]{width:92%}.w-full{width:100%}.w-10{width:2.5rem}.w-2{width:0.5rem}.w-36{width:9rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-9{width:2.25rem}.w-2\.5{width:0.625rem}.w-11{width:2.75rem}.min-w-0{min-width:0px}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-2xl{max-width:42rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes spin{to{transform:rotate(360deg)}}.animate-spin{animation:spin 1s linear infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-1{gap:0.25rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-all{word-break:break-all}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded{border-radius:0.25rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-amber-500\/35{border-color:rgb(245 158 11 / 0.35)}.border-emerald-400{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.border-emerald-500\/35{border-color:rgb(16 185 129 / 0.35)}.border-emerald-500\/40{border-color:rgb(16 185 129 / 0.4)}.border-emerald-500\/45{border-color:rgb(16 185 129 / 0.45)}.border-emerald-500\/50{border-color:rgb(16 185 129 / 0.5)}.border-indigo-400\/30{border-color:rgb(129 140 248 / 0.3)}.border-indigo-500\/40{border-color:rgb(99 102 241 / 0.4)}.border-rose-500\/40{border-color:rgb(244 63 94 / 0.4)}.border-slate-600{--tw-border-opacity:1;border-color:rgb(71 85 105 / var(--tw-border-opacity, 1))}.border-slate-700\/80{border-color:rgb(51 65 85 / 0.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-slate-800\/80{border-color:rgb(30 41 59 / 0.8)}.border-teal-500\/40{border-color:rgb(20 184 166 / 0.4)}.border-slate-800\/90{border-color:rgb(30 41 59 / 0.9)}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.border-t-transparent{border-top-color:transparent}.bg-\[\#0B1120\]{--tw-bg-opacity:1;background-color:rgb(11 17 32 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-indigo-500\/15{background-color:rgb(99 102 241 / 0.15)}.bg-slate-950\/90{background-color:rgb(2 6 23 / 0.9)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-emerald-500\/25{background-color:rgb(16 185 129 / 0.25)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-950\/30{background-color:rgb(2 44 34 / 0.3)}.bg-indigo-500\/20{background-color:rgb(99 102 241 / 0.2)}.bg-indigo-500\/25{background-color:rgb(99 102 241 / 0.25)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-500\/15{background-color:rgb(244 63 94 / 0.15)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-800\/90{background-color:rgb(30 41 59 / 0.9)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-emerald-950\/95{background-color:rgb(2 44 34 / 0.95)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-950\/60{--tw-gradient-from:rgb(2 44 34 / 0.6) var(--tw-gradient-from-position);--tw-gradient-to:rgb(2 44 34 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-indigo-600{--tw-gradient-from:#4f46e5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(79 70 229 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-indigo-950\/40{--tw-gradient-from:rgb(30 27 75 / 0.4) var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 27 75 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-indigo-950\/60{--tw-gradient-from:rgb(30 27 75 / 0.6) var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 27 75 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-teal-500{--tw-gradient-to:rgb(20 184 166 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #14b8a6 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-purple-600{--tw-gradient-to:rgb(147 51 234 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #9333ea var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-slate-900{--tw-gradient-to:rgb(15 23 42 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0f172a var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-indigo-600{--tw-gradient-to:#4f46e5 var(--tw-gradient-to-position)}.to-emerald-600{--tw-gradient-to:#059669 var(--tw-gradient-to-position)}.to-emerald-950\/40{--tw-gradient-to:rgb(2 44 34 / 0.4) var(--tw-gradient-to-position)}.to-slate-900{--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.p-6{padding:1.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-2{padding:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.pr-12{padding-right:3rem}.pb-24{padding-bottom:6rem}.pt-1{padding-top:0.25rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.font-mono{font-family:"JetBrains Mono", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.leading-none{line-height:1}.tracking-tight{letter-spacing:-0.025em}.tracking-widest{letter-spacing:0.1em}.tracking-wider{letter-spacing:0.05em}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amber-200\/90{color:rgb(253 230 138 / 0.9)}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-indigo-200{--tw-text-opacity:1;color:rgb(199 210 254 / var(--tw-text-opacity, 1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-teal-300{--tw-text-opacity:1;color:rgb(94 234 212 / var(--tw-text-opacity, 1))}.text-teal-400{--tw-text-opacity:1;color:rgb(45 212 191 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184 / var(--tw-placeholder-opacity, 1))}.accent-emerald-500{accent-color:#10b981}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-emerald-950\/50{--tw-shadow-color:rgb(2 44 34 / 0.5);--tw-shadow:var(--tw-shadow-colored)}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.blur-2xl{--tw-blur:blur(40px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-500\/30:hover{background-color:rgb(99 102 241 / 0.3)}.hover\:bg-rose-950:hover{--tw-bg-opacity:1;background-color:rgb(76 5 25 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-950\/80:hover{background-color:rgb(76 5 25 / 0.8)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-900:hover{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-500:hover{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:from-emerald-400:hover{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgb(52 211 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-teal-500:hover{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-rose-300:hover{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-95:hover{opacity:0.95}.focus\:border-emerald-500:focus{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.focus\:border-indigo-500:focus{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.focus\:border-amber-500:focus{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-\[0\.98\]:active{--tw-scale-x:0.98;--tw-scale-y:0.98;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:p-7{padding:1.75rem}.sm\:p-4{padding:1rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}}</style></head>
+<body class="min-h-screen flex flex-col bg-[#0B1120] text-slate-100">
+
+  <!-- Non-blocking Toast Banner -->
+  <div id="toastBox" class="fixed top-4 left-1/2 -translate-x-1/2 z-[90] w-[92%] max-w-md flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ======================================================================= -->
+  <!-- PAGE 1: LOGIN / SECURITY GATE (Default Password: 12345)                 -->
+  <!-- ======================================================================= -->
+  <section id="page-login" class="min-h-screen flex flex-col items-center justify-center px-5 py-10 relative overflow-hidden hidden">
+    <div class="absolute -top-24 -left-24 w-72 h-72 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -right-24 w-72 h-72 bg-indigo-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="w-full max-w-sm glass-card rounded-3xl p-6 sm:p-7 space-y-6 relative z-10 page-fade">
+      <div class="text-center space-y-2">
+        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 via-teal-500 to-indigo-600 flex items-center justify-center mx-auto shadow-xl shadow-emerald-950/50">
+          <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+          </svg>
+        </div>
+        <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-[11px] font-bold text-emerald-300">
+          LIVE WEB APP PUBLISHER
+        </div>
+        <h1 class="text-2xl font-extrabold text-white tracking-tight">Admin Dashboard</h1>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          ChatGPT / Gemini මගින් සාදන ලද Web Apps සෘජුවම අන්තර්ජාලයට Publish කර Public Link ලබා ගන්න.
+        </p>
+      </div>
+
+      <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1.5">Admin මුරපදය (Password)</label>
+          <div class="relative">
+            <input id="loginPassInput" type="password" inputmode="numeric" required="" placeholder="මුරපදය ඇතුළත් කරන්න..." class="w-full min-h-[48px] bg-slate-950/90 border border-slate-700 rounded-2xl px-4 pr-12 text-base font-mono text-white tracking-widest focus:outline-none focus:border-emerald-500 transition">
+            <button type="button" onclick="togglePassEye('loginPassInput')" class="w-12 h-12 absolute right-0 top-0 flex items-center justify-center text-slate-400 hover:text-white">
+              👁️
+            </button>
+          </div>
+          <div class="flex items-center justify-between mt-2 text-[11px]">
+            <span class="text-slate-400">Default Password: <strong class="text-emerald-400 font-mono">12345</strong></span>
+            <label class="flex items-center gap-1.5 text-slate-300 cursor-pointer">
+              <input id="rememberMeCheck" type="checkbox" checked="" class="w-4 h-4 accent-emerald-500 rounded">
+              <span>මතක තබාගන්න</span>
+            </label>
+          </div>
+        </div>
+
+        <div id="loginErrorMsg" class="hidden p-3 rounded-2xl bg-rose-500/15 border border-rose-500/40 text-xs font-semibold text-rose-300 text-center">
+          වැරදි මුරපදයකි! කරුණාකර නැවත පරීක්ෂා කරන්න.
+        </div>
+
+        <button type="submit" class="w-full min-h-[48px] rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 font-extrabold text-sm shadow-lg shadow-emerald-950/50 transition active:scale-[0.98]">
+          Dashboard වෙත පිවිසෙන්න ➤
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- AUTHENTICATED MULTI-PAGE ADMIN SHELL                                    -->
+  <!-- ======================================================================= -->
+  <div id="adminShell" class="flex-1 flex flex-col max-w-2xl w-full mx-auto pb-24">
+
+    <!-- Top Sticky App Header -->
+    <header class="sticky top-0 z-30 glass-bar border-b border-slate-800/80 px-4 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-indigo-600 flex items-center justify-center text-white font-extrabold text-sm shadow shrink-0">
+          🚀
+        </div>
+        <div class="min-w-0">
+          <h2 class="text-sm sm:text-base font-extrabold text-white leading-tight truncate">AppForge Publisher</h2>
+          <p id="headerPageSubtitle" class="text-[11px] text-emerald-400 font-semibold truncate">Settings &amp; Permanent Deploy</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- GitHub Live Status Pill -->
+        <button onclick="navigateTo('settings')" id="ghHeaderBadge" class="min-h-[38px] px-2.5 rounded-xl bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 text-[11px] font-bold flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>@nilupulsandaruwanapp</span></button>
+        <button onclick="logoutAdmin()" class="min-h-[38px] w-9 rounded-xl bg-slate-800/90 hover:bg-rose-950/80 border border-slate-700 text-slate-300 hover:text-rose-300 flex items-center justify-center text-xs transition" title="Logout">
+          🔒
+        </button>
+      </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- PAGE 2: HOME / DASHBOARD OVERVIEW                                     -->
+    <!-- ===================================================================== -->
+    <main id="page-dashboard" class="flex-1 px-4 pt-5 space-y-5 page-fade hidden">
+
+      <!-- Prominent Self-Deploy Banner (Shown when not running on github.io yet) -->
+      <div id="permanentDeployBanner" class="glass-card rounded-3xl p-4 border-indigo-500/40 bg-gradient-to-br from-indigo-950/60 via-slate-900 to-emerald-950/40 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <span class="px-2.5 py-0.5 rounded-full bg-indigo-500/25 border border-indigo-400/30 text-indigo-200 text-[10px] font-extrabold uppercase">
+            🌐 ස්ථිර Admin URL එකක් සාදන්න
+          </span>
+          <span class="text-[11px] text-emerald-300 font-bold">Token මැකෙන්නේ නැත!</span>
+        </div>
+        <p class="text-xs text-slate-200 leading-relaxed">
+          Preview window එක තාවකාලික බැවින්, Settings වලට ඔබගේ GitHub Token එක දමා <strong>"Deploy Permanent Admin Dashboard"</strong> එබූ විට මෙම Admin Dashboard එක ඔබගේම ස්ථිර <code class="text-emerald-300">*.github.io</code> ලිපිනයකට publish වේ. ඉන්පසු Browser එකේ Token එක සදහටම Save වී පවතී!
+        </p>
+        <button onclick="navigateTo('settings')" class="w-full min-h-[48px] rounded-2xl bg-gradient-to-r from-indigo-600 to-emerald-600 hover:opacity-95 text-white font-extrabold text-xs shadow-lg transition active:scale-[0.98]">
+          🚀 Settings වෙත ගොස් ස්ථිර Dashboard එක Deploy කරන්න ➤
+        </button>
+      </div>
+
+      <!-- Running Permanently Badge (Shown once opened on real *.github.io host) -->
+      <div id="permanentActiveBanner" class="hidden glass-card rounded-2xl p-3.5 border-emerald-500/40 bg-emerald-950/30 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="text-xl">🛡️</span>
+          <div class="min-w-0">
+            <div class="text-xs font-extrabold text-emerald-300">Permanent Host Active</div>
+            <div class="text-[11px] text-slate-300 truncate">ඔබගේ GitHub Token සහ Settings ස්ථිරව Save වී ඇත.</div>
+          </div>
+        </div>
+        <button onclick="copyCurrentDashboardUrl()" class="px-3 py-2 rounded-xl bg-emerald-600 text-white text-[11px] font-extrabold shrink-0">
+          📋 Copy URL
+        </button>
+      </div>
+
+      <!-- Welcome Hero Card -->
+      <div class="glass-card rounded-3xl p-5 relative overflow-hidden">
+        <div class="absolute -right-10 -top-10 w-36 h-36 bg-emerald-500/15 rounded-full blur-2xl pointer-events-none"></div>
+        <span class="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+          INSTANT WEB PUBLISHING
+        </span>
+        <h3 class="text-xl font-extrabold text-white mt-2 leading-snug">
+          තත්පර 10කින් Web App එකක් Live කරන්න!
+        </h3>
+        <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+          ChatGPT හෝ Gemini වලින් හදාගත් HTML/JS code එක paste කර Publish එබූ සැණින් ඕනෑම අයෙකුට යැවිය හැකි Public Link එකක් ලැබේ.
+        </p>
+        <button onclick="openNewPublishPage()" class="mt-4 w-full min-h-[48px] rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 shadow-lg transition active:scale-[0.98]">
+          <span>🚀</span>
+          <span>අලුත් Web App එකක් Publish කරන්න</span>
+        </button>
+      </div>
+
+      <!-- KPI Stats Grid -->
+      <div class="grid grid-cols-3 gap-3">
+        <div class="glass-card rounded-2xl p-3.5 text-center">
+          <div class="text-2xl font-extrabold text-white" id="statTotalApps">1</div>
+          <div class="text-[11px] text-slate-400 font-semibold mt-0.5">Total Apps</div>
+        </div>
+        <div class="glass-card rounded-2xl p-3.5 text-center">
+          <div class="text-2xl font-extrabold text-emerald-400" id="statLiveUrls">0</div>
+          <div class="text-[11px] text-slate-400 font-semibold mt-0.5">Live Public</div>
+        </div>
+        <div class="glass-card rounded-2xl p-3.5 text-center">
+          <div class="text-sm font-extrabold text-indigo-300 mt-1.5 truncate" id="statGhUser">Not Linked</div>
+          <div class="text-[11px] text-slate-400 font-semibold mt-1">Host Account</div>
+        </div>
+      </div>
+
+      <!-- Recent Publish Activity -->
+      <div class="space-y-3">
+        <div class="flex items-center justify-between">
+          <h4 class="text-sm font-extrabold text-white">🕒 මෑතකදී Publish කළ Apps</h4>
+          <button onclick="navigateTo('apps')" class="text-xs font-bold text-emerald-400 hover:underline">සියල්ල බලන්න →</button>
+        </div>
+        <div id="recentAppsList" class="space-y-3">
+        <div class="glass-card rounded-2xl p-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-11 h-11 rounded-2xl bg-slate-900 border border-slate-700/80 flex items-center justify-center text-xl shrink-0">
+              🌊
+            </div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5">
+                <h5 class="text-sm font-extrabold text-white truncate">Lanka River Alert Network</h5>
+                <span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[10px] font-bold">v1.0.0</span>
+              </div>
+              <div class="text-[11px] font-mono text-slate-400 truncate">
+                Local Preview Only
+              </div>
+            </div>
+          </div>
+
+          
+            <button onclick="openLivePreview('app_lanka_river_01')" class="min-h-[40px] px-3.5 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 text-xs font-extrabold shrink-0">
+              ▶ View
+            </button>
+          
+        </div>
+      </div>
+      </div>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- PAGE 3: PUBLISH / UPDATE WEB APP PAGE                                 -->
+    <!-- ===================================================================== -->
+    <main id="page-publish" class="hidden flex-1 px-4 pt-5 space-y-5 page-fade">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 id="publishPageHeading" class="text-lg font-extrabold text-white">🚀 අලුත් Web App එකක් Publish කරන්න</h3>
+          <p class="text-xs text-slate-400">ChatGPT / Gemini code paste කර Live Public Link එක ලබා ගන්න</p>
+        </div>
+        <button id="cancelUpdateBtn" onclick="resetPublishForm()" class="hidden px-3 py-2 rounded-xl bg-slate-800 text-xs font-bold text-slate-300">
+          Cancel
+        </button>
+      </div>
+
+      <!-- Live Publishing Progress Banner -->
+      <div id="publishProgressBox" class="hidden glass-card rounded-3xl p-4 border-emerald-500/40 bg-emerald-950/30 space-y-2.5">
+        <div class="flex items-center gap-2.5">
+          <div class="w-5 h-5 border-2 border-emerald-400 border-t-transparent rounded-full animate-spin shrink-0"></div>
+          <div id="publishStatusTitle" class="text-xs font-extrabold text-emerald-300">Publishing to Live Web...</div>
+        </div>
+        <div class="w-full bg-slate-900 rounded-full h-2 overflow-hidden">
+          <div id="publishProgressBar" class="bg-emerald-500 h-2 rounded-full transition-all duration-300" style="width: 20%"></div>
+        </div>
+        <p id="publishStatusDetail" class="text-[11px] text-slate-300">GitHub Repository සූදානම් කරමින් පවතී...</p>
+      </div>
+
+      <!-- Published Result Link Box (Shows immediately after publishing!) -->
+      <div id="publishedResultCard" class="hidden glass-card rounded-3xl p-4 border-emerald-500/50 bg-gradient-to-br from-emerald-950/60 to-slate-900 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/25 text-emerald-300 text-[10px] font-extrabold">
+            ✅ LIVE PUBLIC LINK READY
+          </span>
+          <button onclick="document.getElementById('publishedResultCard').classList.add('hidden')" class="text-xs text-slate-400 px-2 py-1">✕</button>
+        </div>
+        <p class="text-xs text-slate-200">ඔබගේ Web App එක සාර්ථකව Publish විය! පහත Link එක ඕනෑම අයෙකුට යවන්න:</p>
+        <div class="bg-slate-950 border border-emerald-500/40 rounded-2xl p-3 flex items-center justify-between gap-2">
+          <a id="resultLiveUrlAnchor" href="#" target="_blank" class="text-xs font-mono text-emerald-400 underline truncate">https://...</a>
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <a id="resultOpenLiveBtn" href="#" target="_blank" class="min-h-[44px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-extrabold flex items-center justify-center gap-1">
+            <span>↗</span> Open Live
+          </a>
+          <button type="button" onclick="copyResultUrl()" class="min-h-[44px] rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold flex items-center justify-center gap-1">
+            <span>📋</span> Copy Link
+          </button>
+          <button type="button" onclick="shareResultWhatsApp()" class="min-h-[44px] rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-extrabold flex items-center justify-center gap-1">
+            <span>💬</span> WhatsApp
+          </button>
+        </div>
+        <p class="text-[11px] text-slate-400">
+          * සටහන: පළමු වරට Publish කළ විට GitHub Pages සක්‍රීය වීමට තත්පර 20–40ක් පමණ ගත විය හැක.
+        </p>
+      </div>
+
+      <form id="appPublishForm" onsubmit="handlePublishSubmit(event)" class="space-y-4">
+        <input type="hidden" id="editingAppId" value="">
+
+        <!-- Basic App Info Card -->
+        <div class="glass-card rounded-3xl p-4 space-y-3.5">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-400">1. App මූලික තොරතුරු</div>
+
+          <div class="grid grid-cols-12 gap-2.5">
+            <div class="col-span-3">
+              <label class="block text-[11px] text-slate-400 mb-1">Icon</label>
+              <input id="pubAppIcon" type="text" value="🌊" maxlength="4" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl text-center text-xl focus:outline-none focus:border-emerald-500">
+            </div>
+            <div class="col-span-9">
+              <label class="block text-[11px] text-slate-400 mb-1">App නම (App Name) *</label>
+              <input id="pubAppName" type="text" required="" oninput="autoGenerateSlug()" placeholder="උදා: Lanka River Alert" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3.5 text-sm text-white focus:outline-none focus:border-emerald-500">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label class="block text-[11px] text-slate-400 mb-1">App URL Slug *</label>
+              <input id="pubAppSlug" type="text" required="" placeholder="lanka-river-alert" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3 text-xs font-mono text-emerald-300 focus:outline-none focus:border-emerald-500">
+            </div>
+            <div>
+              <label class="block text-[11px] text-slate-400 mb-1">Version *</label>
+              <input id="pubAppVersion" type="text" required="" value="v1.0.0" placeholder="v1.0.0" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3 text-xs font-mono text-white focus:outline-none focus:border-emerald-500">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">විස්තරය (Description)</label>
+            <input id="pubAppDesc" type="text" placeholder="මෙම Web App එක පිළිබඳ කෙටි විස්තරයක්..." class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3.5 text-xs text-white focus:outline-none focus:border-emerald-500">
+          </div>
+        </div>
+
+        <!-- Code Input / Upload Card -->
+        <div class="glass-card rounded-3xl p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-400">2. App Code (ChatGPT / Gemini HTML)</span>
+            <div class="flex items-center gap-1.5">
+              <button type="button" onclick="previewDraftCode()" class="min-h-[38px] px-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 text-[11px] font-bold">
+                📱 Mobile Preview
+              </button>
+              <button type="button" onclick="pasteFromClipboard()" class="min-h-[38px] px-3 rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 border border-indigo-500/40 text-indigo-300 text-[11px] font-bold">
+                📋 Paste Code
+              </button>
+            </div>
+          </div>
+
+          <!-- Upload .html file button -->
+          <label class="flex items-center justify-center gap-2 w-full min-h-[48px] px-4 rounded-2xl bg-slate-950/90 hover:bg-slate-900 border border-dashed border-slate-600 text-xs font-bold text-slate-300 cursor-pointer transition">
+            <span>📁</span>
+            <span id="uploadedFileNameLabel">.html ගොනුවක් තෝරන්න (Upload .html File)</span>
+            <input id="pubHtmlFileInput" type="file" accept=".html,.htm,.txt" onchange="handleHtmlFileUpload(event)" class="hidden">
+          </label>
+
+          <!-- Direct Code Editor Textarea -->
+          <div>
+            <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+              <span>ChatGPT / Gemini දුන් සම්පූර්ණ HTML code එක මෙතැන paste කරන්න:</span>
+              <button type="button" onclick="insertStarterTemplate()" class="text-emerald-400 hover:underline font-semibold">Sample Code</button>
+            </div>
+            <textarea id="pubAppCode" rows="8" required="" placeholder="&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;!-- ChatGPT හෝ Gemini මගින් ලබාගත් සම්පූර්ණ HTML code එක මෙතැන Paste කරන්න --&gt;
+&lt;/html&gt;" class="w-full bg-slate-950 border border-slate-700 rounded-2xl p-3 text-xs font-mono text-emerald-200 leading-relaxed focus:outline-none focus:border-indigo-500"></textarea>
+          </div>
+        </div>
+
+        <!-- Submit Publish Button -->
+        <button type="submit" id="publishBtnSubmit" class="w-full min-h-[52px] rounded-2xl bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-600 hover:opacity-95 text-white font-extrabold text-sm shadow-xl shadow-emerald-950/50 transition active:scale-[0.98]">
+          🚀 Publish to Live Web (Public Link ලබාගන්න)
+        </button>
+      </form>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- PAGE 4: MY PUBLISHED APPS                                             -->
+    <!-- ===================================================================== -->
+    <main id="page-apps" class="hidden flex-1 px-4 pt-5 space-y-4 page-fade">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h3 class="text-lg font-extrabold text-white">📱 My Published Apps</h3>
+          <p class="text-xs text-slate-400">Live Public URLs, Preview, සහ App Updates</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="syncReposFromGitHub()" id="syncGhBtn" class="min-h-[38px] px-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-emerald-300">
+            🔄 Sync
+          </button>
+          <span id="appsCountBadge" class="px-3 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-xs font-extrabold text-emerald-300">
+            1 App
+          </span>
+        </div>
+      </div>
+
+      <input id="appsSearchInput" oninput="renderAppsPage()" type="text" placeholder="🔍 App නමින් සොයන්න..." class="w-full min-h-[48px] bg-slate-900/90 border border-slate-700/80 rounded-2xl px-4 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-emerald-500">
+
+      <div id="publishedAppsList" class="space-y-4"></div>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- PAGE 5: SETTINGS & PERMANENT SELF-DEPLOY SETUP                        -->
+    <!-- ===================================================================== -->
+    <main id="page-settings" class="flex-1 px-4 pt-5 space-y-5 page-fade">
+      <div>
+        <h3 class="text-lg font-extrabold text-white">⚙️ Settings &amp; Permanent Self-Deploy</h3>
+        <p class="text-xs text-slate-400">GitHub Token සම්බන්ධ කිරීම, ස්ථිර Admin Dashboard Deploy කිරීම සහ Backup</p>
+      </div>
+
+      <!-- STEP 1: GitHub Personal Access Token Setup -->
+      <div class="glass-card rounded-3xl p-4 space-y-3.5 border-emerald-500/30">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-400">1. GitHub Account සම්බන්ධ කිරීම</span>
+          <span id="ghConnStatusTag" class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-bold">Connected</span>
+        </div>
+
+        <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-3.5 space-y-1.5 text-[11px] text-slate-300 leading-relaxed">
+          <div class="font-bold text-white">📌 නොමිලේ GitHub Token ලබාගන්නා ආකාරය:</div>
+          <p>1. <a href="https://github.com/settings/tokens/new?description=AppForgePublisher&amp;scopes=repo" target="_blank" class="text-emerald-400 underline font-bold" rel="noopener noreferrer">GitHub Token Generator වෙත පිවිසෙන්න ↗</a></p>
+          <p>2. <strong>"repo"</strong> box එක tick වී ඇති බව බලා <strong>Generate token</strong> ඔබා <code>ghp_...</code> token එක copy කරගන්න.</p>
+          <p>3. පහත box එකේ Paste කර <strong>Test &amp; Save Connection</strong> ඔබන්න.</p>
+        </div>
+
+        <form onsubmit="saveAndTestGitHub(event)" class="space-y-3">
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">GitHub Personal Access Token (ghp_...) *</label>
+            <div class="relative">
+              <input id="ghTokenInput" type="password" required="" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3.5 pr-12 text-xs font-mono text-emerald-300 focus:outline-none focus:border-emerald-500">
+              <button type="button" onclick="togglePassEye('ghTokenInput')" class="w-12 h-12 absolute right-0 top-0 flex items-center justify-center text-slate-400">👁️</button>
+            </div>
+          </div>
+
+          <div id="ghConnectedUserBox" class="p-3 rounded-2xl bg-emerald-500/15 border border-emerald-500/35 flex items-center gap-3">
+            <img id="ghAvatarImg" src="https://avatars.githubusercontent.com/u/362658251?v=4" alt="Avatar" class="w-10 h-10 rounded-full border border-emerald-400">
+            <div class="text-xs text-emerald-200 font-semibold">
+              ✅ Connected as: <span id="ghUsernameDisplay" class="font-mono font-extrabold text-white">@nilupulsandaruwanapp</span>
+            </div>
+          </div>
+
+          <div class="flex gap-2">
+            <button type="submit" id="ghTestSaveBtn" class="flex-1 min-h-[48px] rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs shadow">🔗 Test &amp; Save Connection</button>
+            <button type="button" onclick="disconnectGitHub()" class="min-h-[48px] px-4 rounded-xl bg-slate-800 hover:bg-rose-950 text-slate-300 hover:text-rose-300 text-xs font-bold">
+              Clear
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- STEP 2: PERMANENT SELF-DEPLOY TO GITHUB PAGES -->
+      <div class="glass-card rounded-3xl p-4 space-y-3.5 border-indigo-500/40 bg-gradient-to-br from-indigo-950/40 to-slate-900">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-indigo-300">2. 🚀 Admin Dashboard එක ස්ථිරව GitHub වලට Publish කරන්න (Self-Deploy)</span>
+        </div>
+
+        <p class="text-xs text-slate-300 leading-relaxed">
+          මෙම Admin Dashboard එකම ඔබගේ GitHub Pages වෙත deploy කර ස්ථිර URL එකක් ලබාගන්න. එම ස්ථිර URL එක Chrome / Safari browser එකෙන් open කළ පසු ඔබගේ GitHub Token එක <strong>කවදාවත් මැකෙන්නේ නැත!</strong>
+        </p>
+
+        <!-- Security Explanation Note -->
+        <div class="bg-slate-950/90 border border-amber-500/30 rounded-2xl p-3 text-[11px] text-amber-200/90 leading-relaxed space-y-1">
+          <div class="font-bold text-amber-300">🛡️ ආරක්ෂක සටහන (GitHub Secret Protection):</div>
+          <p>Public GitHub repository code එකක් ඇතුළට <code>ghp_</code> token එක කෙලින්ම ඇතුළත් කළහොත් GitHub විසින් ආරක්ෂාව සඳහා එම token එක ස්වයංක්‍රීයව අවලංගු (revoke) කරයි. එබැවින් ස්ථිර URL එකට deploy කළ පසු එම browser එකේ <strong>localStorage</strong> තුළ Token එක සුරක්ෂිතව Save වී පවතී.</p>
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-slate-400 mb-1">Admin Dashboard Repository නම</label>
+          <input id="selfDeployRepoInput" type="text" value="app-publisher-admin" placeholder="app-publisher-admin" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3.5 text-xs font-mono text-indigo-300 focus:outline-none focus:border-indigo-500">
+        </div>
+
+        <button type="button" onclick="deployPermanentAdminDashboard()" id="selfDeployBtn" class="w-full min-h-[50px] rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-emerald-600 hover:opacity-95 text-white font-extrabold text-xs shadow-lg transition active:scale-[0.98]" disabled="">⏳ Admin Dashboard Deploying to GitHub Pages...</button>
+
+        <!-- Permanent Admin URL Result Box -->
+        <div id="selfDeployResultBox" class="hidden bg-slate-950 border border-emerald-500/45 rounded-2xl p-3.5 space-y-2.5">
+          <div class="text-[11px] font-extrabold text-emerald-400">✅ ඔබගේ ස්ථිර Admin Dashboard URL එක සූදානම්:</div>
+          <a id="selfDeployLiveLink" href="#" target="_blank" class="block text-xs font-mono text-white underline break-all">https://...</a>
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <a id="selfDeployOpenBtn" href="#" target="_blank" class="min-h-[42px] rounded-xl bg-emerald-600 text-white text-xs font-extrabold flex items-center justify-center">
+              ↗ Open Permanent URL
+            </a>
+            <button type="button" onclick="copySelfDeployUrl()" class="min-h-[42px] rounded-xl bg-slate-800 text-slate-200 text-xs font-extrabold">
+              📋 Copy Link
+            </button>
+          </div>
+          <p class="text-[11px] text-slate-400">
+            * මෙම URL එක open කර Settings වෙත ගොස් Token එක (හෝ පහත Setup Key එක) එක් වරක් save කළ පසු සදහටම save වී තිබේ.
+          </p>
+        </div>
+      </div>
+
+      <!-- STEP 3: ONE-TAP CONFIG SETUP KEY & BACKUP -->
+      <div class="glass-card rounded-3xl p-4 space-y-3">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-teal-400">3. 🔑 Setup Key &amp; Config Backup (ඕනෑම Device එකකට)</div>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          ඔබගේ Token සහ සියලුම Apps වෙනත් phone එකකට හෝ ස්ථිර Admin URL එකට තත්පර 2කින් ගෙන යාමට <strong>Copy Setup Key</strong> හෝ <strong>Export config.json</strong> භාවිතා කරන්න.
+        </p>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" onclick="copySetupKey()" class="min-h-[48px] rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-extrabold text-xs flex items-center justify-center gap-1.5">
+            <span>🔑</span> Copy Setup Key
+          </button>
+          <button type="button" onclick="promptPasteSetupKey()" class="min-h-[48px] rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-teal-300 font-extrabold text-xs flex items-center justify-center gap-1.5">
+            <span>📥</span> Paste Setup Key
+          </button>
+        </div>
+
+        <div id="setupKeyInputArea" class="hidden space-y-2 pt-1">
+          <textarea id="setupKeyTextarea" rows="3" placeholder="APPFORGE_KEY::... මෙතැන Paste කරන්න" class="w-full bg-slate-950 border border-teal-500/40 rounded-xl p-2.5 text-[11px] font-mono text-teal-200 focus:outline-none"></textarea>
+          <button type="button" onclick="applySetupKey()" class="w-full min-h-[44px] rounded-xl bg-emerald-600 text-white text-xs font-extrabold">
+            ✅ Restore from Setup Key
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5 pt-1">
+          <button type="button" onclick="exportAllAppsJSON()" class="min-h-[46px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs flex items-center justify-center gap-1.5">
+            <span>⬇️</span> Export config.json
+          </button>
+          <label class="min-h-[46px] rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-bold text-xs flex items-center justify-center gap-1.5 cursor-pointer">
+            <span>⬆️</span> Import config.json
+            <input type="file" accept=".json" onchange="importBackupJSON(event)" class="hidden">
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 4: CHANGE ADMIN PASSWORD -->
+      <div class="glass-card rounded-3xl p-4 space-y-3">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-amber-400">4. 🔒 Admin මුරපදය වෙනස් කරන්න</div>
+        <form onsubmit="handleChangePassword(event)" class="space-y-3">
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">වත්මන් මුරපදය (Current Password)</label>
+            <input id="secCurrPass" type="password" required="" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3.5 text-sm text-white focus:outline-none focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">නව මුරපදය (New Password)</label>
+            <input id="secNewPass" type="password" required="" minlength="4" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3.5 text-sm text-white focus:outline-none focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">නව මුරපදය තහවුරු කරන්න (Confirm)</label>
+            <input id="secConfirmPass" type="password" required="" minlength="4" class="w-full min-h-[48px] bg-slate-950 border border-slate-700 rounded-xl px-3.5 text-sm text-white focus:outline-none focus:border-amber-500">
+          </div>
+          <button type="submit" class="w-full min-h-[48px] rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs">
+            මුරපදය යාවත්කාලීන කරන්න
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Bottom Mobile Tab Navigation -->
+    <nav class="fixed bottom-0 inset-x-0 z-40 glass-bar border-t border-slate-800/90">
+      <div class="max-w-2xl mx-auto grid grid-cols-4 px-2 py-1.5">
+        <button onclick="navigateTo('dashboard')" id="nav-dashboard" class="nav-tab min-h-[50px] flex flex-col items-center justify-center rounded-2xl transition text-slate-400">
+          <span class="text-lg leading-none">🏠</span>
+          <span class="text-[11px] font-bold mt-1">Home</span>
+        </button>
+        <button onclick="openNewPublishPage()" id="nav-publish" class="nav-tab min-h-[50px] flex flex-col items-center justify-center rounded-2xl text-slate-400 hover:text-white transition">
+          <span class="text-lg leading-none">🚀</span>
+          <span class="text-[11px] font-bold mt-1">Publish</span>
+        </button>
+        <button onclick="navigateTo('apps')" id="nav-apps" class="nav-tab min-h-[50px] flex flex-col items-center justify-center rounded-2xl text-slate-400 hover:text-white transition">
+          <span class="text-lg leading-none">📱</span>
+          <span class="text-[11px] font-bold mt-1">Apps</span>
+        </button>
+        <button onclick="navigateTo('settings')" id="nav-settings" class="nav-tab min-h-[50px] flex flex-col items-center justify-center rounded-2xl hover:text-white transition text-emerald-400 bg-emerald-500/10">
+          <span class="text-lg leading-none">⚙️</span>
+          <span class="text-[11px] font-bold mt-1">Settings</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- FULL-SCREEN LIVE MOBILE PREVIEW MODAL                                   -->
+  <!-- ======================================================================= -->
+  <div id="livePreviewModal" class="hidden fixed inset-0 z-50 bg-slate-950 flex flex-col">
+    <div class="bg-slate-900 border-b border-slate-800 px-3 py-2.5 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+        <div class="min-w-0">
+          <div id="previewModalTitle" class="text-xs font-extrabold text-white truncate">Mobile Live Preview</div>
+          <div id="previewModalUrl" class="text-[10px] font-mono text-emerald-400 truncate">Preview Mode</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button onclick="downloadActivePreviewHtml()" class="min-h-[38px] px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold">
+          ⬇️ .HTML
+        </button>
+        <button onclick="closeLivePreview()" class="min-h-[38px] px-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-extrabold">
+          ✕ Close
+        </button>
+      </div>
+    </div>
+    <div class="flex-1 bg-slate-950 flex items-center justify-center p-2 sm:p-4 overflow-hidden">
+      <iframe id="livePreviewIframe" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-same-origin" class="w-full max-w-md h-full rounded-2xl bg-white border border-slate-700 shadow-2xl"></iframe>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       EMBEDDED DEFAULT CONFIG (Automatically updated when self-deploying)
+    ========================================================================= */
+    const EMBEDDED_CONFIG = {"defaultPassword":"12345","adminRepoName":"app-publisher-admin","permanentAdminUrl":"https://nilupulsandaruwanapp.github.io/app-publisher-admin/"};
+
+    const DB_KEY = 'appforge_gh_publisher_v3';
+    const SESSION_KEY = 'appforge_admin_session_v3';
+
+    const SAMPLE_RIVER_APP_CODE = `<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lanka River Alert Network</title>
+  <script src="https://cdn.tailwindcss.com"><\/script>
+</head>
+<body class="bg-slate-950 text-white font-sans p-4 max-w-md mx-auto space-y-4">
+  <header class="flex items-center justify-between bg-slate-900 p-4 rounded-2xl border border-slate-800">
+    <div>
+      <span class="text-xs text-emerald-400 font-bold">LIVE NETWORK</span>
+      <h1 class="text-lg font-extrabold">🌊 Lanka River Alert</h1>
+    </div>
+    <span class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">v1.0.0</span>
+  </header>
+  <div class="bg-gradient-to-br from-rose-950 to-slate-900 border border-rose-500/40 p-5 rounded-3xl text-center space-y-3">
+    <p class="text-xs text-rose-300 font-bold uppercase">Emergency Flood & Storm Siren</p>
+    <button onclick="document.getElementById('status').innerText='🚨 ALARM TESTED SUCCESSFULLY!'" class="w-32 h-32 rounded-full bg-red-600 hover:bg-red-500 font-extrabold text-sm shadow-xl active:scale-95 transition">
+      🚨 TEST<br/>ALARM
+    </button>
+    <p id="status" class="text-xs text-slate-300">තත්ත්වය: සූදානම් (Standby)</p>
+  </div>
+</body>
+</html>`;
+
+    const DEFAULT_DB = {
+      password: EMBEDDED_CONFIG.defaultPassword || '12345',
+      ghToken: '',
+      ghUsername: '',
+      ghAvatar: '',
+      adminRepoName: EMBEDDED_CONFIG.adminRepoName || 'app-publisher-admin',
+      permanentAdminUrl: EMBEDDED_CONFIG.permanentAdminUrl || '',
+      apps: [
+        {
+          id: 'app_lanka_river_01',
+          icon: '🌊',
+          name: 'Lanka River Alert Network',
+          slug: 'lanka-river-alert',
+          version: 'v1.0.0',
+          description: 'ශ්‍රී ලංකාවේ ගංගා ජල මට්ටම් සහ කුණාටු අනතුරු ඇඟවීම් පද්ධතිය',
+          liveUrl: '',
+          isPublishedLive: false,
+          code: SAMPLE_RIVER_APP_CODE,
+          updatedAt: 'Sample App'
+        }
+      ]
+    };
+
+    function loadDB() {
+      try {
+        const raw = localStorage.getItem(DB_KEY);
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_DB));
+        return { ...JSON.parse(JSON.stringify(DEFAULT_DB)), ...JSON.parse(raw) };
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_DB));
+      }
+    }
+
+    let db = loadDB();
+    let currentPreviewApp = null;
+
+    function saveDB() {
+      try {
+        localStorage.setItem(DB_KEY, JSON.stringify(db));
+      } catch (e) {
+        showToast('Storage සීමාව ඉක්මවා ඇත — Backup කර පැරණි apps ඉවත් කරන්න.', 'error');
+      }
+    }
+
+    /* =========================================================================
+       TOAST NOTIFICATION
+    ========================================================================= */
+    function showToast(text, type = 'success') {
+      const box = document.getElementById('toastBox');
+      const styles = {
+        success: 'bg-emerald-950/95 border-emerald-500 text-emerald-200',
+        error: 'bg-rose-950/95 border-rose-500 text-rose-200',
+        info: 'bg-slate-900/95 border-indigo-500 text-indigo-200'
+      };
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto px-4 py-3 rounded-2xl border shadow-2xl text-xs font-bold text-center backdrop-blur-md transition-opacity duration-300 ${styles[type] || styles.info}`;
+      el.textContent = text;
+      box.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 300);
+      }, 3400);
+    }
+
+    /* =========================================================================
+       AUTHENTICATION
+    ========================================================================= */
+    function togglePassEye(inputId) {
+      const inp = document.getElementById(inputId);
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const val = document.getElementById('loginPassInput').value;
+      const err = document.getElementById('loginErrorMsg');
+
+      if (val === db.password) {
+        err.classList.add('hidden');
+        document.getElementById('loginPassInput').value = '';
+        if (document.getElementById('rememberMeCheck').checked) {
+          localStorage.setItem(SESSION_KEY, '1');
+        } else {
+          sessionStorage.setItem(SESSION_KEY, '1');
+        }
+        enterAdminShell();
+        showToast('✅ Admin Dashboard වෙත සාදරයෙන් පිළිගනිමු!', 'success');
+      } else {
+        err.classList.remove('hidden');
+      }
+    }
+
+    function enterAdminShell() {
+      document.getElementById('page-login').classList.add('hidden');
+      document.getElementById('adminShell').classList.remove('hidden');
+      updateConnectionUI();
+      navigateTo('dashboard');
+    }
+
+    function logoutAdmin() {
+      localStorage.removeItem(SESSION_KEY);
+      sessionStorage.removeItem(SESSION_KEY);
+      document.getElementById('adminShell').classList.add('hidden');
+      document.getElementById('page-login').classList.remove('hidden');
+      showToast('🔒 ආරක්ෂිතව Logout විය', 'info');
+    }
+
+    function updateConnectionUI() {
+      const isConnected = Boolean(db.ghToken && db.ghUsername);
+      const isRealHost = window.location.hostname.endsWith('github.io') || (window.location.protocol === 'https:' && !window.location.hostname.includes('usercontent') && !window.location.hostname.includes('sandbox'));
+
+      const badge = document.getElementById('ghHeaderBadge');
+      const deployBanner = document.getElementById('permanentDeployBanner');
+      const activeBanner = document.getElementById('permanentActiveBanner');
+      const connTag = document.getElementById('ghConnStatusTag');
+      const connBox = document.getElementById('ghConnectedUserBox');
+      const userDisp = document.getElementById('ghUsernameDisplay');
+      const avatarImg = document.getElementById('ghAvatarImg');
+
+      if (isRealHost) {
+        if (deployBanner) deployBanner.classList.add('hidden');
+        if (activeBanner) activeBanner.classList.remove('hidden');
+      } else {
+        if (deployBanner) deployBanner.classList.remove('hidden');
+        if (activeBanner) activeBanner.classList.add('hidden');
+      }
+
+      if (isConnected) {
+        badge.className = 'min-h-[38px] px-2.5 rounded-xl bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 text-[11px] font-bold flex items-center gap-1.5';
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>@${db.ghUsername}</span>`;
+        if (connTag) {
+          connTag.className = 'px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-bold';
+          connTag.textContent = 'Connected';
+        }
+        if (connBox && userDisp) {
+          connBox.classList.remove('hidden');
+          userDisp.textContent = '@' + db.ghUsername;
+          if (db.ghAvatar && avatarImg) {
+            avatarImg.src = db.ghAvatar;
+            avatarImg.classList.remove('hidden');
+          }
+        }
+      } else {
+        badge.className = 'min-h-[38px] px-2.5 rounded-xl bg-amber-500/15 border border-amber-500/35 text-amber-300 text-[11px] font-bold flex items-center gap-1.5';
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-400"></span><span>Setup GitHub</span>`;
+        if (connTag) {
+          connTag.className = 'px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 text-[10px] font-bold';
+          connTag.textContent = 'Not Connected';
+        }
+        if (connBox) connBox.classList.add('hidden');
+      }
+    }
+
+    function copyCurrentDashboardUrl() {
+      copyAppLink(window.location.href);
+    }
+
+    /* =========================================================================
+       NAVIGATION CONTROLLER
+    ========================================================================= */
+    function navigateTo(pageName) {
+      const pages = ['dashboard', 'publish', 'apps', 'settings'];
+      const subtitles = {
+        dashboard: 'Home Overview',
+        publish: 'Publish / Update Web App',
+        apps: 'My Published Apps',
+        settings: 'Settings & Permanent Deploy'
+      };
+
+      pages.forEach(p => {
+        const el = document.getElementById('page-' + p);
+        const navBtn = document.getElementById('nav-' + p);
+        if (p === pageName) {
+          el.classList.remove('hidden');
+          if (navBtn) {
+            navBtn.classList.add('text-emerald-400', 'bg-emerald-500/10');
+            navBtn.classList.remove('text-slate-400');
+          }
+        } else {
+          el.classList.add('hidden');
+          if (navBtn) {
+            navBtn.classList.remove('text-emerald-400', 'bg-emerald-500/10');
+            navBtn.classList.add('text-slate-400');
+          }
+        }
+      });
+
+      document.getElementById('headerPageSubtitle').textContent = subtitles[pageName] || 'Admin Studio';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      if (pageName === 'dashboard') renderDashboardPage();
+      if (pageName === 'apps') renderAppsPage();
+      if (pageName === 'settings') renderSettingsPage();
+    }
+
+    /* =========================================================================
+       PAGE 2: HOME / DASHBOARD OVERVIEW
+    ========================================================================= */
+    function renderDashboardPage() {
+      const total = db.apps.length;
+      const live = db.apps.filter(a => a.isPublishedLive && a.liveUrl).length;
+
+      document.getElementById('statTotalApps').textContent = total;
+      document.getElementById('statLiveUrls').textContent = live;
+      document.getElementById('statGhUser').textContent = db.ghUsername ? '@' + db.ghUsername : 'Not Linked';
+
+      const recentBox = document.getElementById('recentAppsList');
+      if (db.apps.length === 0) {
+        recentBox.innerHTML = `<div class="glass-card rounded-2xl p-6 text-center text-xs text-slate-400">තවම Apps කිසිවක් Publish කර නැත.</div>`;
+        return;
+      }
+
+      recentBox.innerHTML = db.apps.slice(0, 4).map(app => `
+        <div class="glass-card rounded-2xl p-3.5 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-11 h-11 rounded-2xl bg-slate-900 border border-slate-700/80 flex items-center justify-center text-xl shrink-0">
+              ${app.icon || '📱'}
+            </div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5">
+                <h5 class="text-sm font-extrabold text-white truncate">${app.name}</h5>
+                <span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[10px] font-bold">${app.version}</span>
+              </div>
+              <div class="text-[11px] font-mono ${app.liveUrl ? 'text-emerald-400' : 'text-slate-400'} truncate">
+                ${app.liveUrl ? app.liveUrl : 'Local Preview Only'}
+              </div>
+            </div>
+          </div>
+
+          ${app.liveUrl ? `
+            <a href="${app.liveUrl}" target="_blank" class="min-h-[40px] px-3.5 rounded-xl bg-emerald-600 text-white text-xs font-extrabold flex items-center shrink-0">
+              ↗ Live
+            </a>
+          ` : `
+            <button onclick="openLivePreview('${app.id}')" class="min-h-[40px] px-3.5 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 text-xs font-extrabold shrink-0">
+              ▶ View
+            </button>
+          `}
+        </div>
+      `).join('');
+    }
+
+    /* =========================================================================
+       GITHUB PAGES REST API ENGINE (Used for both Apps & Self-Deploy)
+    ========================================================================= */
+    function utf8ToBase64(str) {
+      return btoa(unescape(encodeURIComponent(str)));
+    }
+
+    function setPublishProgress(visible, percent = 0, title = '', detail = '') {
+      const box = document.getElementById('publishProgressBox');
+      if (!visible) {
+        box.classList.add('hidden');
+        return;
+      }
+      box.classList.remove('hidden');
+      document.getElementById('publishProgressBar').style.width = percent + '%';
+      document.getElementById('publishStatusTitle').textContent = title;
+      document.getElementById('publishStatusDetail').textContent = detail;
+    }
+
+    async function deployHtmlToGitHubPagesRepo(repoSlug, htmlCode, descriptionText, commitMessage, onProgress) {
+      const token = db.ghToken.trim();
+      const owner = db.ghUsername.trim();
+      const headers = {
+        'Authorization': `Bearer ${token}`,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      };
+
+      if (onProgress) onProgress(25, '1/3 Repository පරීක්ෂා කරමින්...', `GitHub හි "${repoSlug}" repository සකසමින් පවතී...`);
+      const repoCheck = await fetch(`https://api.github.com/repos/${owner}/${repoSlug}`, { headers });
+
+      if (repoCheck.status === 404) {
+        const createRes = await fetch('https://api.github.com/user/repos', {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            name: repoSlug,
+            description: descriptionText,
+            private: false,
+            auto_init: true
+          })
+        });
+        if (!createRes.ok) {
+          const errData = await createRes.json().catch(() => ({}));
+          throw new Error(errData.message || 'Repository නිර්මාණය කිරීම අසාර්ථක විය.');
+        }
+        await new Promise(r => setTimeout(r, 1500));
+      } else if (!repoCheck.ok) {
+        throw new Error('GitHub API සම්බන්ධතා දෝෂයකි. Token එක පරීක්ෂා කරන්න.');
+      }
+
+      if (onProgress) onProgress(65, '2/3 Code Upload කරමින්...', 'index.html ගොනුව සජීවීව upload කරමින් පවතී...');
+      let existingSha = undefined;
+      const fileCheck = await fetch(`https://api.github.com/repos/${owner}/${repoSlug}/contents/index.html`, { headers });
+      if (fileCheck.ok) {
+        const fileJson = await fileCheck.json();
+        existingSha = fileJson.sha;
+      }
+
+      const putBody = {
+        message: commitMessage,
+        content: utf8ToBase64(htmlCode)
+      };
+      if (existingSha) putBody.sha = existingSha;
+
+      const uploadRes = await fetch(`https://api.github.com/repos/${owner}/${repoSlug}/contents/index.html`, {
+        method: 'PUT',
+        headers,
+        body: JSON.stringify(putBody)
+      });
+
+      if (!uploadRes.ok) {
+        const errData = await uploadRes.json().catch(() => ({}));
+        throw new Error(errData.message || 'Code upload කිරීම අසාර්ථක විය.');
+      }
+
+      if (onProgress) onProgress(90, '3/3 Public Live Link සක්‍රීය කරමින්...', 'GitHub Pages hosting සක්‍රීය කරමින් පවතී...');
+      const repoInfoRes = await fetch(`https://api.github.com/repos/${owner}/${repoSlug}`, { headers });
+      const repoInfo = repoInfoRes.ok ? await repoInfoRes.json() : { default_branch: 'main' };
+      const defaultBranch = repoInfo.default_branch || 'main';
+
+      await fetch(`https://api.github.com/repos/${owner}/${repoSlug}/pages`, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify({
+          source: { branch: defaultBranch, path: '/' }
+        })
+      }).catch(() => {});
+
+      if (onProgress) onProgress(100, '✅ සාර්ථකව Publish විය!', 'Public Link එක සූදානම්.');
+      return `https://${owner}.github.io/${repoSlug}/`;
+    }
+
+    /* =========================================================================
+       PERMANENT SELF-DEPLOY ADMIN DASHBOARD (SETTINGS PAGE)
+    ========================================================================= */
+    async function deployPermanentAdminDashboard() {
+      if (!db.ghToken || !db.ghUsername) {
+        showToast('⚠️ පළමුව ඉහත 1 වන පියවරේදී GitHub Token එක සම්බන්ධ කරන්න!', 'error');
+        return;
+      }
+
+      const repoName = document.getElementById('selfDeployRepoInput').value
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9-]/g, '-')
+        .replace(/^-+|-+$/g, '') || 'app-publisher-admin';
+
+      const btn = document.getElementById('selfDeployBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ Admin Dashboard Deploying to GitHub Pages...';
+
+      try {
+        const permanentUrl = `https://${db.ghUsername}.github.io/${repoName}/`;
+
+        // Serialize current clean HTML document with custom password & permanent URL embedded (without committing raw ghp_ token so GitHub Secret Scanning never revokes it)
+        let fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const safeEmbedded = JSON.stringify({
+          defaultPassword: db.password,
+          adminRepoName: repoName,
+          permanentAdminUrl: permanentUrl
+        });
+        fullHtml = fullHtml.replace(
+          /const EMBEDDED_CONFIG = \{[\s\S]*?\};/,
+          `const EMBEDDED_CONFIG = ${safeEmbedded};`
+        );
+
+        const deployedUrl = await deployHtmlToGitHubPagesRepo(
+          repoName,
+          fullHtml,
+          'AppForge Permanent Admin Dashboard',
+          'Deploy Permanent Admin Dashboard'
+        );
+
+        db.adminRepoName = repoName;
+        db.permanentAdminUrl = deployedUrl;
+        saveDB();
+
+        const resBox = document.getElementById('selfDeployResultBox');
+        const linkEl = document.getElementById('selfDeployLiveLink');
+        const openBtn = document.getElementById('selfDeployOpenBtn');
+        linkEl.href = deployedUrl;
+        linkEl.textContent = deployedUrl;
+        openBtn.href = deployedUrl;
+        resBox.classList.remove('hidden');
+
+        showToast('🚀 ස්ථිර Admin Dashboard URL එක සාර්ථකව නිර්මාණය විය!', 'success');
+      } catch (err) {
+        showToast('❌ Self-Deploy දෝෂයකි: ' + err.message, 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🚀 Deploy Permanent Admin Dashboard';
+      }
+    }
+
+    function copySelfDeployUrl() {
+      const url = document.getElementById('selfDeployLiveLink').textContent;
+      copyAppLink(url);
+    }
+
+    /* =========================================================================
+       ONE-TAP SETUP KEY & BACKUP EXPORT / IMPORT
+    ========================================================================= */
+    function copySetupKey() {
+      const payload = {
+        t: db.ghToken,
+        u: db.ghUsername,
+        a: db.ghAvatar,
+        p: db.password,
+        apps: db.apps
+      };
+      const encoded = 'APPFORGE_KEY::' + utf8ToBase64(JSON.stringify(payload));
+      copyAppLink(encoded);
+      showToast('🔑 Setup Key Copy විය! ස්ථිර Admin URL එකට ගොස් Paste Setup Key ඔබන්න.', 'success');
+    }
+
+    function promptPasteSetupKey() {
+      const area = document.getElementById('setupKeyInputArea');
+      area.classList.toggle('hidden');
+      document.getElementById('setupKeyTextarea').focus();
+    }
+
+    function applySetupKey() {
+      const raw = document.getElementById('setupKeyTextarea').value.trim();
+      if (!raw.startsWith('APPFORGE_KEY::')) {
+        showToast('❌ වලංගු Setup Key එකක් නොවේ!', 'error');
+        return;
+      }
+      try {
+        const b64 = raw.replace('APPFORGE_KEY::', '');
+        const jsonStr = decodeURIComponent(escape(atob(b64)));
+        const parsed = JSON.parse(jsonStr);
+
+        if (parsed.t) db.ghToken = parsed.t;
+        if (parsed.u) db.ghUsername = parsed.u;
+        if (parsed.a) db.ghAvatar = parsed.a;
+        if (parsed.p) db.password = parsed.p;
+        if (Array.isArray(parsed.apps)) db.apps = parsed.apps;
+
+        saveDB();
+        renderSettingsPage();
+        document.getElementById('setupKeyInputArea').classList.add('hidden');
+        document.getElementById('setupKeyTextarea').value = '';
+        showToast('✅ GitHub Token සහ සියලුම Apps ස්ථිරව Save විය!', 'success');
+      } catch (e) {
+        showToast('❌ Setup Key කියවීමේ දෝෂයකි.', 'error');
+      }
+    }
+
+    /* =========================================================================
+       PAGE 3: PUBLISH / UPDATE NEW APPS
+    ========================================================================= */
+    function openNewPublishPage() {
+      resetPublishForm();
+      navigateTo('publish');
+    }
+
+    function autoGenerateSlug() {
+      if (document.getElementById('editingAppId').value) return;
+      const name = document.getElementById('pubAppName').value;
+      const slug = name
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9\s-]/g, '')
+        .replace(/\s+/g, '-')
+        .replace(/-+/g, '-');
+      document.getElementById('pubAppSlug').value = slug || 'my-web-app';
+    }
+
+    async function pasteFromClipboard() {
+      try {
+        const text = await navigator.clipboard.readText();
+        if (text) {
+          document.getElementById('pubAppCode').value = text;
+          showToast('📋 Clipboard එකෙන් Code එක Paste විය!', 'success');
+        } else {
+          showToast('Clipboard හිස්ව ඇත — text box එක මත long-press කර Paste කරන්න.', 'info');
+        }
+      } catch (e) {
+        document.getElementById('pubAppCode').focus();
+        showToast('Code box එක මත tap කර Paste තෝරන්න.', 'info');
+      }
+    }
+
+    function handleHtmlFileUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      document.getElementById('uploadedFileNameLabel').textContent = '✅ ' + file.name;
+      if (!document.getElementById('pubAppName').value) {
+        const cleanName = file.name.replace(/\.(html|htm|txt)$/i, '').replace(/[-_]/g, ' ');
+        document.getElementById('pubAppName').value = cleanName;
+        autoGenerateSlug();
+      }
+      const reader = new FileReader();
+      reader.onload = function (evt) {
+        document.getElementById('pubAppCode').value = evt.target.result;
+        showToast('📁 HTML ගොනුව සාර්ථකව load විය!', 'success');
+      };
+      reader.readAsText(file);
+    }
+
+    function insertStarterTemplate() {
+      document.getElementById('pubAppCode').value = SAMPLE_RIVER_APP_CODE;
+      showToast('Sample Code ඇතුළත් කරන ලදී', 'info');
+    }
+
+    function previewDraftCode() {
+      const code = document.getElementById('pubAppCode').value.trim();
+      const name = document.getElementById('pubAppName').value.trim() || 'Draft Web App';
+      const version = document.getElementById('pubAppVersion').value.trim() || 'v1.0.0';
+      if (!code) {
+        showToast('පළමුව HTML code එක ඇතුළත් කරන්න.', 'error');
+        return;
+      }
+      currentPreviewApp = { name, slug: 'draft-app', version, code, liveUrl: 'Draft Mobile Preview' };
+      document.getElementById('previewModalTitle').textContent = `📱 ${name} (${version})`;
+      document.getElementById('previewModalUrl').textContent = 'Mobile Draft Preview';
+      document.getElementById('livePreviewIframe').srcdoc = code;
+      document.getElementById('livePreviewModal').classList.remove('hidden');
+    }
+
+    async function handlePublishSubmit(e) {
+      e.preventDefault();
+      const editId = document.getElementById('editingAppId').value;
+      const icon = document.getElementById('pubAppIcon').value.trim() || '📱';
+      const name = document.getElementById('pubAppName').value.trim();
+      const slug = document.getElementById('pubAppSlug').value.trim().toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/^-+|-+$/g, '') || 'my-app';
+      const version = document.getElementById('pubAppVersion').value.trim();
+      const description = document.getElementById('pubAppDesc').value.trim();
+      const code = document.getElementById('pubAppCode').value.trim();
+      const nowStr = 'අද, ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+      const submitBtn = document.getElementById('publishBtnSubmit');
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-60');
+
+      let liveUrl = '';
+      let isPublishedLive = false;
+
+      try {
+        if (db.ghToken && db.ghUsername) {
+          liveUrl = await deployHtmlToGitHubPagesRepo(
+            slug,
+            code,
+            `${name} (${version}) - ${description || 'Published via AppForge'}`,
+            `Publish ${name} ${version}`,
+            (pct, title, detail) => setPublishProgress(true, pct, title, detail)
+          );
+          setTimeout(() => setPublishProgress(false), 1800);
+          isPublishedLive = true;
+
+          const resCard = document.getElementById('publishedResultCard');
+          const resAnchor = document.getElementById('resultLiveUrlAnchor');
+          const openBtn = document.getElementById('resultOpenLiveBtn');
+          resAnchor.href = liveUrl;
+          resAnchor.textContent = liveUrl;
+          openBtn.href = liveUrl;
+          resCard.classList.remove('hidden');
+          showToast('🚀 Public Link සමඟ සාර්ථකව Publish විය!', 'success');
+        } else {
+          showToast('⚠️ GitHub Token නොමැති නිසා Local Preview ලෙස Save විය. Public link සඳහා Settings වල Token දමන්න.', 'info');
+        }
+
+        if (editId) {
+          const idx = db.apps.findIndex(a => a.id === editId);
+          if (idx >= 0) {
+            db.apps[idx] = {
+              ...db.apps[idx],
+              icon, name, slug, version, description, code,
+              liveUrl: liveUrl || db.apps[idx].liveUrl,
+              isPublishedLive: isPublishedLive || db.apps[idx].isPublishedLive,
+              updatedAt: nowStr
+            };
+          }
+        } else {
+          db.apps.unshift({
+            id: 'app_' + Date.now(),
+            icon, name, slug, version, description,
+            liveUrl,
+            isPublishedLive,
+            code,
+            updatedAt: nowStr
+          });
+        }
+
+        saveDB();
+        if (!isPublishedLive) {
+          resetPublishForm();
+          navigateTo('apps');
+        }
+      } catch (err) {
+        setPublishProgress(false);
+        showToast('❌ Publish දෝෂයකි: ' + err.message, 'error');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-60');
+      }
+    }
+
+    function copyResultUrl() {
+      const url = document.getElementById('resultLiveUrlAnchor').textContent;
+      copyAppLink(url);
+    }
+
+    function shareResultWhatsApp() {
+      const url = document.getElementById('resultLiveUrlAnchor').textContent;
+      const name = document.getElementById('pubAppName').value.trim() || 'New Web App';
+      const msg = encodeURIComponent(`🚀 ${name}\nLive Web App Link:\n${url}`);
+      window.open(`https://wa.me/?text=${msg}`, '_blank');
+    }
+
+    function startEditApp(appId) {
+      const app = db.apps.find(a => a.id === appId);
+      if (!app) return;
+
+      document.getElementById('editingAppId').value = app.id;
+      document.getElementById('pubAppIcon').value = app.icon || '📱';
+      document.getElementById('pubAppName').value = app.name;
+      document.getElementById('pubAppSlug').value = app.slug;
+
+      const parts = app.version.replace(/^v/i, '').split('.');
+      if (parts.length === 3 && !isNaN(parts[2])) {
+        parts[2] = Number(parts[2]) + 1;
+        document.getElementById('pubAppVersion').value = 'v' + parts.join('.');
+      } else {
+        document.getElementById('pubAppVersion').value = app.version;
+      }
+
+      document.getElementById('pubAppDesc').value = app.description || '';
+      document.getElementById('pubAppCode').value = app.code || '';
+
+      document.getElementById('publishPageHeading').textContent = '🔄 App Update & Re-publish';
+      document.getElementById('publishBtnSubmit').textContent = '🔄 Update & Re-publish Now';
+      document.getElementById('cancelUpdateBtn').classList.remove('hidden');
+
+      navigateTo('publish');
+    }
+
+    function resetPublishForm() {
+      document.getElementById('appPublishForm').reset();
+      document.getElementById('editingAppId').value = '';
+      document.getElementById('pubAppIcon').value = '📱';
+      document.getElementById('pubAppVersion').value = 'v1.0.0';
+      document.getElementById('uploadedFileNameLabel').textContent = '.html ගොනුවක් තෝරන්න (Upload .html File)';
+      document.getElementById('publishPageHeading').textContent = '🚀 අලුත් Web App එකක් Publish කරන්න';
+      document.getElementById('publishBtnSubmit').textContent = '🚀 Publish to Live Web (Public Link ලබාගන්න)';
+      document.getElementById('cancelUpdateBtn').classList.add('hidden');
+    }
+
+    /* =========================================================================
+       PAGE 4: MY PUBLISHED APPS & GITHUB REPO SYNC
+    ========================================================================= */
+    async function syncReposFromGitHub() {
+      if (!db.ghToken || !db.ghUsername) {
+        showToast('පළමුව Settings වෙත ගොස් GitHub Token සම්බන්ධ කරන්න.', 'error');
+        return;
+      }
+      const btn = document.getElementById('syncGhBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳...';
+
+      try {
+        const res = await fetch('https://api.github.com/user/repos?per_page=50&sort=updated', {
+          headers: {
+            'Authorization': `Bearer ${db.ghToken}`,
+            'Accept': 'application/vnd.github+json'
+          }
+        });
+        if (!res.ok) throw new Error('GitHub repos ලබාගත නොහැක.');
+        const repos = await res.json();
+        let added = 0;
+
+        repos.forEach(r => {
+          if (r.has_pages && r.name !== db.adminRepoName) {
+            const exists = db.apps.some(a => a.slug === r.name);
+            if (!exists) {
+              db.apps.push({
+                id: 'gh_' + r.id,
+                icon: '🌐',
+                name: r.name.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
+                slug: r.name,
+                version: 'v1.0.0',
+                description: r.description || '',
+                liveUrl: `https://${db.ghUsername}.github.io/${r.name}/`,
+                isPublishedLive: true,
+                code: '',
+                updatedAt: 'GitHub Synced'
+              });
+              added++;
+            }
+          }
+        });
+
+        saveDB();
+        renderAppsPage();
+        showToast(added > 0 ? `✅ GitHub වෙතින් Apps ${added}ක් සොයා ගන්නා ලදී!` : 'සියලුම GitHub Pages Apps දැනටමත් ඇතුළත්ව ඇත.', 'success');
+      } catch (e) {
+        showToast('❌ ' + e.message, 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🔄 Sync';
+      }
+    }
+
+    function renderAppsPage() {
+      const query = (document.getElementById('appsSearchInput').value || '').toLowerCase();
+      const filtered = db.apps.filter(a =>
+        a.name.toLowerCase().includes(query) ||
+        a.slug.toLowerCase().includes(query) ||
+        (a.description || '').toLowerCase().includes(query)
+      );
+
+      document.getElementById('appsCountBadge').textContent = `${filtered.length} ${filtered.length === 1 ? 'App' : 'Apps'}`;
+
+      const container = document.getElementById('publishedAppsList');
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="glass-card rounded-3xl p-8 text-center space-y-3">
+            <div class="text-4xl">📭</div>
+            <div class="text-sm font-bold text-white">Apps කිසිවක් හමු නොවීය</div>
+            <button onclick="openNewPublishPage()" class="min-h-[44px] px-5 rounded-xl bg-emerald-600 text-white text-xs font-extrabold">+ අලුත් App එකක් Publish කරන්න</button>
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(app => {
+        const hasLive = Boolean(app.isPublishedLive && app.liveUrl);
+        return `
+          <div class="glass-card rounded-3xl p-4 space-y-3.5">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-12 h-12 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-center text-2xl shrink-0">
+                  ${app.icon || '📱'}
+                </div>
+                <div class="min-w-0">
+                  <h4 class="text-base font-extrabold text-white truncate">${app.name}</h4>
+                  <div class="flex items-center gap-2 mt-1 flex-wrap">
+                    <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold ${hasLive ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40' : 'bg-amber-500/20 text-amber-300 border border-amber-500/40'}">
+                      ${hasLive ? '● LIVE PUBLIC' : '● LOCAL DRAFT'}
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md bg-slate-800 text-slate-300 font-mono text-[10px] font-bold">${app.version}</span>
+                    <span class="text-[11px] text-slate-400">${app.updatedAt}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            ${hasLive ? `
+              <div class="bg-slate-950/90 border border-emerald-500/35 rounded-2xl px-3 py-2.5 flex items-center justify-between gap-2">
+                <a href="${app.liveUrl}" target="_blank" class="text-[11px] font-mono text-emerald-400 underline truncate">${app.liveUrl}</a>
+                <button onclick="copyAppLink('${app.liveUrl}')" class="min-h-[34px] px-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-[11px] font-extrabold text-white shrink-0">
+                  📋 Copy
+                </button>
+              </div>
+            ` : `
+              <div class="bg-slate-950/80 border border-slate-800 rounded-2xl px-3 py-2 flex items-center justify-between gap-2">
+                <span class="text-[11px] text-slate-400">Public Link සෑදීමට Update ඔබා Publish කරන්න</span>
+                <button onclick="startEditApp('${app.id}')" class="text-[11px] font-bold text-emerald-400 underline shrink-0">Publish Live ➤</button>
+              </div>
+            `}
+
+            <div class="grid grid-cols-12 gap-2 pt-1">
+              <button onclick="openLivePreview('${app.id}')" class="col-span-5 min-h-[46px] rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 transition active:scale-95">
+                <span>▶</span>
+                <span>Preview</span>
+              </button>
+              <button onclick="startEditApp('${app.id}')" class="col-span-5 min-h-[46px] rounded-xl bg-indigo-600/25 hover:bg-indigo-600/40 border border-indigo-500/40 text-indigo-200 text-xs font-extrabold flex items-center justify-center gap-1 transition active:scale-95">
+                <span>🔄</span>
+                <span>Update</span>
+              </button>
+              <button onclick="deleteApp('${app.id}')" class="col-span-2 min-h-[46px] rounded-xl bg-rose-500/15 hover:bg-rose-500/30 border border-rose-500/30 text-rose-300 text-xs font-bold flex items-center justify-center transition active:scale-95" title="Delete">
+                🗑️
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function copyAppLink(url) {
+      const temp = document.createElement('textarea');
+      temp.value = url;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('📋 Copy විය!', 'success');
+    }
+
+    function deleteApp(appId) {
+      db.apps = db.apps.filter(a => a.id !== appId);
+      saveDB();
+      renderAppsPage();
+      showToast('🗑️ App එක ලැයිස්තුවෙන් ඉවත් කරන ලදී', 'info');
+    }
+
+    /* =========================================================================
+       LIVE PREVIEW MODAL
+    ========================================================================= */
+    function openLivePreview(appId) {
+      const app = db.apps.find(a => a.id === appId);
+      if (!app) return;
+      if (!app.code && app.liveUrl) {
+        window.open(app.liveUrl, '_blank');
+        return;
+      }
+      currentPreviewApp = app;
+
+      document.getElementById('previewModalTitle').textContent = `${app.icon || '📱'} ${app.name} (${app.version})`;
+      document.getElementById('previewModalUrl').textContent = app.liveUrl || 'Local Mobile Preview';
+      document.getElementById('livePreviewIframe').srcdoc = app.code || '<h2 style="font-family:sans-serif;padding:20px;">No local code cached.</h2>';
+      document.getElementById('livePreviewModal').classList.remove('hidden');
+    }
+
+    function closeLivePreview() {
+      document.getElementById('livePreviewModal').classList.add('hidden');
+      document.getElementById('livePreviewIframe').srcdoc = '';
+      currentPreviewApp = null;
+    }
+
+    function downloadActivePreviewHtml() {
+      if (!currentPreviewApp) return;
+      const blob = new Blob([currentPreviewApp.code], { type: 'text/html' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${currentPreviewApp.slug || 'app'}-${currentPreviewApp.version}.html`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('⬇️ Standalone .html file බාගත විය!', 'success');
+    }
+
+    /* =========================================================================
+       PAGE 5: SETTINGS & GITHUB CONNECTION
+    ========================================================================= */
+    function renderSettingsPage() {
+      document.getElementById('ghTokenInput').value = db.ghToken || '';
+      document.getElementById('selfDeployRepoInput').value = db.adminRepoName || 'app-publisher-admin';
+
+      if (db.permanentAdminUrl) {
+        const resBox = document.getElementById('selfDeployResultBox');
+        const linkEl = document.getElementById('selfDeployLiveLink');
+        const openBtn = document.getElementById('selfDeployOpenBtn');
+        linkEl.href = db.permanentAdminUrl;
+        linkEl.textContent = db.permanentAdminUrl;
+        openBtn.href = db.permanentAdminUrl;
+        resBox.classList.remove('hidden');
+      }
+
+      updateConnectionUI();
+    }
+
+    async function saveAndTestGitHub(e) {
+      e.preventDefault();
+      const token = document.getElementById('ghTokenInput').value.trim();
+      if (!token) return;
+
+      const btn = document.getElementById('ghTestSaveBtn');
+      btn.disabled = true;
+      btn.textContent = '⏳ පරීක්ෂා කරමින්...';
+
+      try {
+        const res = await fetch('https://api.github.com/user', {
+          headers: {
+            'Authorization': `Bearer ${token}`,
+            'Accept': 'application/vnd.github+json'
+          }
+        });
+        if (!res.ok) throw new Error('වලංගු නොවන GitHub Token එකකි.');
+        const userData = await res.json();
+
+        db.ghToken = token;
+        db.ghUsername = userData.login;
+        db.ghAvatar = userData.avatar_url || '';
+        saveDB();
+        updateConnectionUI();
+        showToast(`✅ සාර්ථකව සම්බන්ධ විය! (@${userData.login})`, 'success');
+      } catch (err) {
+        showToast('❌ ' + err.message, 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🔗 Test & Save Connection';
+      }
+    }
+
+    function disconnectGitHub() {
+      db.ghToken = '';
+      db.ghUsername = '';
+      db.ghAvatar = '';
+      saveDB();
+      document.getElementById('ghTokenInput').value = '';
+      updateConnectionUI();
+      showToast('GitHub සම්බන්ධතාවය ඉවත් කරන ලදී', 'info');
+    }
+
+    function handleChangePassword(e) {
+      e.preventDefault();
+      const curr = document.getElementById('secCurrPass').value;
+      const next = document.getElementById('secNewPass').value;
+      const conf = document.getElementById('secConfirmPass').value;
+
+      if (curr !== db.password) {
+        showToast('❌ වත්මන් මුරපදය වැරදියි!', 'error');
+        return;
+      }
+      if (next !== conf) {
+        showToast('❌ නව මුරපද දෙක නොගැලපේ!', 'error');
+        return;
+      }
+
+      db.password = next;
+      saveDB();
+      e.target.reset();
+      showToast('🔑 Admin මුරපදය සාර්ථකව වෙනස් කරන ලදී!', 'success');
+    }
+
+    function exportAllAppsJSON() {
+      const exportData = {
+        ghToken: db.ghToken,
+        ghUsername: db.ghUsername,
+        ghAvatar: db.ghAvatar,
+        password: db.password,
+        apps: db.apps
+      };
+      const blob = new Blob([JSON.stringify(exportData, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'appforge-config.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('⬇️ config.json බාගත විය!', 'success');
+    }
+
+    function importBackupJSON(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (evt) {
+        try {
+          const imported = JSON.parse(evt.target.result);
+          if (imported && Array.isArray(imported.apps)) {
+            if (imported.ghToken) db.ghToken = imported.ghToken;
+            if (imported.ghUsername) db.ghUsername = imported.ghUsername;
+            if (imported.ghAvatar) db.ghAvatar = imported.ghAvatar;
+            if (imported.password) db.password = imported.password;
+            db.apps = imported.apps;
+            saveDB();
+            renderSettingsPage();
+            showToast('✅ config.json වෙතින් සියල්ල Restore කරන ලදී!', 'success');
+          } else {
+            showToast('❌ වලංගු නොවන config.json ගොනුවකි.', 'error');
+          }
+        } catch (err) {
+          showToast('❌ JSON කියවීමේ දෝෂයකි.', 'error');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    /* =========================================================================
+       INIT
+    ========================================================================= */
+    window.onload = function () {
+      const hasSession = localStorage.getItem(SESSION_KEY) === '1' || sessionStorage.getItem(SESSION_KEY) === '1';
+      if (hasSession) {
+        enterAdminShell();
+      }
+    };
+  </script>
+
+</body></html>
